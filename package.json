@@ -2,6 +2,9 @@
   "name": "lucky-spin-dashboard",
   "private": true,
   "version": "0.1.0",
+  "description": "Affiliate marketing dashboard for tracking game earnings and referrals.",
+  "author": "Shahid",
+  "keywords": ["react", "typescript", "dashboard", "affiliate", "tailwind"],
   "type": "module",
   "scripts": {
     "dev": "vite",
